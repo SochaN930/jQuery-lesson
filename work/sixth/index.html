@@ -89,12 +89,10 @@
 
         }).fail(function(err) {
           console.log(err);
-          alert('ポケモンの詳細情報の取得に失敗しました');
         });
 
         }).fail(function(err) {
           console.log(err);
-          alert('ポケモンの情報の取得に失敗しました');
         });
       });
       // 捕まえるの処理
@@ -110,7 +108,6 @@
 
           }).fail(function(err) {
             console.log(err);
-            alert('モンスターボールの情報の取得に失敗しました');
           });
         } else {
           $('#wrapper').html(failHtml);
