@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="format-detection" content="telephone=no">
-    <title>jQuery</title>
+    <title>jQuery Third</title>
     <link rel="stylesheet" href="../../common/css/reset.css">
     <link rel="stylesheet" href="../../common/css/base.css">
     <link rel="stylesheet" href="./css/style.css">
@@ -30,6 +30,20 @@
       // .eq() 引数に応じたindexの要素を指定します。
       // .addClass() クラスを追加します。
       // .removeClass() クラスを削除します。
+      
+      // 3つのタブそれぞれにクリック時の処理の登録　「＞」は直下の子要素
+      // クリックしたタブが３つのうち何番目か調べる
+      // 下の内容をいったん全部隠す
+      // 同じ番号の内容だけを表示します。eq()は「〇番目の要素を選ぶ」メソッド
+      // 先に全部から外す
+      // クリックしたものにつける
+      $('.nav > li').click(function(){
+        var index = $('.nav > li').index(this);
+        $('.contents > li').css('display', 'none');
+        $('.contents > li').eq(index).css('display', 'block');
+        $('.nav > li').removeClass('select');
+        $(this).addClass('select')
+      });
     </script>
   </body>
 </html>

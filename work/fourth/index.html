@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="format-detection" content="telephone=no">
-    <title>jQuery</title>
+    <title>jQuery Fourth</title>
     <link rel="stylesheet" href="../../common/css/reset.css">
     <link rel="stylesheet" href="../../common/css/base.css">
     <link rel="stylesheet" href="./css/style.css">
@@ -61,6 +61,16 @@
       // ・連続で何回もホバーした時、手を止めているのにリストがスライドし続けないか
       // ・出てきたリストの上にホバーできるか
       // ※必ずレビュー前に上記挙動が問題ないか確認すること
+
+      $('.menu__list > li').hover(showMenu, hideMenu);
+
+      function showMenu() {
+        $(this).children('.menu__list__childList').slideDown();
+      }
+
+      function hideMenu() {
+        $(this).children('.menu__list__childList').slideUp();
+      }
     </script>
   </body>
 </html>
